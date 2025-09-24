@@ -1,8 +1,8 @@
 import React from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { HashRouter as Router, Routes, Route } from "react-router-dom";
 import FormPage from "./FormPage";
 import DisplayData from "./DisplayData";
-import "./App.css"; // 👈 dark theme CSS yahan se import hoga
+import "./App.css";
 
 function App() {
   return (
@@ -16,3 +16,4 @@ function App() {
 }
 
 export default App;
+
